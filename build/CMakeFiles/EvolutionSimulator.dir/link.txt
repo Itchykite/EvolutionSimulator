@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/EvolutionSimulator.dir/link.d CMakeFiles/EvolutionSimulator.dir/src/Food.cpp.o CMakeFiles/EvolutionSimulator.dir/src/Organism.cpp.o CMakeFiles/EvolutionSimulator.dir/src/Simulator.cpp.o CMakeFiles/EvolutionSimulator.dir/src/main.cpp.o -o EvolutionSimulator  /usr/lib/libraylib.so.6.0.0 -lm
