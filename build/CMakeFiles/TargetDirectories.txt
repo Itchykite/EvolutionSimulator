@@ -1,0 +1,3 @@
+/home/kacper/cpp/EvolutionSimulator/build/CMakeFiles/EvolutionSimulator.dir
+/home/kacper/cpp/EvolutionSimulator/build/CMakeFiles/edit_cache.dir
+/home/kacper/cpp/EvolutionSimulator/build/CMakeFiles/rebuild_cache.dir
